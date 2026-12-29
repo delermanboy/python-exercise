@@ -1,14 +1,20 @@
-[![Python 练习站 · 按知识点练习 · 重做错题 · 计时自测](showcase/cover.svg)](https://delermanboy.github.io/python-exercise/)
+[![Python 练习站 · 按知识点练习 · 重做错题 · 计时自测](showcase/cover.jpg)](https://delermanboy.github.io/python-exercise/)
 
 # Python 练习站
 
-把 580 道 Python 练习组织成顺序刷题、专项复习和模拟考试。
+580 道 Python 练习，支持顺序刷题、专项复习和模拟考试。
 
 **[↗ 在线体验](https://delermanboy.github.io/python-exercise/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 答题时可以少碰几次鼠标
 
-先做一组顺序练习，遇到不确定的题就按 F 标记。回到错题本后可以筛选重做。答题时按 Ctrl + Enter 提交，左右方向键切题。
+| 快捷键 | 动作 |
+| --- | --- |
+| <kbd>Ctrl</kbd> + <kbd>Enter</kbd> | 提交答案 |
+| <kbd>Ctrl</kbd> + <kbd>S</kbd> | 保存草稿 |
+| <kbd>←</kbd> / <kbd>→</kbd> | 切换题目 |
+| <kbd>F</kbd> | 标记重点 |
+| <kbd>?</kbd> | 查看快捷键 |
 
 ## 界面预览
 

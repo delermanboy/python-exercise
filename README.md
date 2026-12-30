@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/python-exercise/"><img width="100%" src="reel/cover.jpg" alt="Python 练习站"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/python-exercise/"><img width="32.8%" src="reel/open.svg" alt="进入练习站"></a><a href="https://delermanboy.github.io/python-exercise/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="切片实验"></a><a href="https://delermanboy.github.io/python-exercise/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/python-exercise/"><img width="32.8%" src="reel/open.svg" alt="进入练习站"></a><a href="https://delermanboy.github.io/python-exercise/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="切片实验"></a><a href="https://delermanboy.github.io/delermanboy/watch/python-exercise/"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 580 道 Python 练习，支持顺序刷题、专项复习和模拟考试。
 
@@ -46,3 +46,7 @@ python -m http.server 8000
 ~~~
 
 打开 [本地页面](http://localhost:8000/index.html)。入口文件为 [`index.html`](index.html)。
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[SpiderLab ↗](https://delermanboy.github.io/delermanboy/watch/spider-learn/)</sub>
